@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Razor-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj": {}
+    "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj": {}
   },
   "projects": {
-    "D:\\Razor-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj": {
+    "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Razor-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj",
+        "projectUniqueName": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj",
         "projectName": "FinanceExpenseTracker",
-        "projectPath": "D:\\Razor-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj",
+        "projectPath": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj",
         "packagesPath": "C:\\Users\\ACER\\.nuget\\packages\\",
-        "outputPath": "D:\\Razor-Tracker\\FinanceExpenseTracker\\obj\\",
+        "outputPath": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -50,6 +50,22 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

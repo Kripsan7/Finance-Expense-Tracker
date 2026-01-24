@@ -1,6 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Data",
+    "\\Models"
   ],
+  "SelectedNode": "\\Models\\Expense.cs",
   "PreviewInSolutionExplorer": false
 }
