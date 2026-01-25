@@ -1,0 +1,10 @@
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.csproj.AssemblyReference.cache
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.AssemblyInfoInputs.cache
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.AssemblyInfo.cs
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.csproj.CoreCompileInputs.cache
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.MvcApplicationPartsAssemblyInfo.cache
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.RazorAssemblyInfo.cache
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.RazorAssemblyInfo.cs
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net9.0\FinanceExpenseTracker.sourcelink.json

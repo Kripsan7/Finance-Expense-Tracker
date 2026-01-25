@@ -5,7 +5,7 @@ namespace FinanceTracker.Data
 {
     public class AppDbContext: DbContext
     {
-        public AppDbContext(AppDbContextOptions<AppDbContext> options) : base(options)
+        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
         {
         }
         public DbSet<Category> Categories { get; set; }
