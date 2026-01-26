@@ -1,11 +1,15 @@
 {
   "ExpandedNodes": [
     "",
+    "\\Data",
+    "\\Migrations",
+    "\\Models",
+    "\\obj",
+    "\\Pages",
+    "\\Properties",
     "\\wwwroot",
-    "\\wwwroot\\css",
     "\\wwwroot\\js",
     "\\wwwroot\\lib"
   ],
-  "SelectedNode": "\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
