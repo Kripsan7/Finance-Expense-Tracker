@@ -1,13 +1,11 @@
 {
   "ExpandedNodes": [
     "",
-    "\\Pages",
-    "\\Pages\\Shared",
     "\\wwwroot",
     "\\wwwroot\\css",
     "\\wwwroot\\js",
     "\\wwwroot\\lib"
   ],
-  "SelectedNode": "\\FinanceExpenseTracker.csproj",
+  "SelectedNode": "\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
