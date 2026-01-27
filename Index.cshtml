@@ -1,7 +1,8 @@
 ﻿@page
-@model IndexModel
+@model FinanceExpenseTracker.Pages.Budgets.IndexModel
 @{
-    ViewData["Title"] = "Home";
+    ViewData["Title"] = "Budgets";
+    Layout = null;
 }
 
 <!DOCTYPE html>
@@ -9,196 +10,117 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Finance Tracker</title>
-    <link rel="stylesheet" href="~/css/expense.css" />
-    <link rel="stylesheet" href="~/css/home.css" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/budget.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 </head>
 <body>
-    <div class="expense-header">
-        <h1><i class="fa-solid fa-wallet"></i> Finance Expense Tracker</h1>
+    <div class="budget-header">
+        <h1><i class="fa-solid fa-chart-pie"></i> Budgets</h1>
     </div>
 
-    <div class="home-container">
-        <!-- Welcome Section -->
-        <div class="welcome-section">
-            <h2>Welcome to Your Finance Manager</h2>
-            <p>Track your expenses, manage budgets, and analyze your spending patterns all in one place.</p>
+    <div class="budget-container">
+        @if (Model.Budgets == null || !Model.Budgets.Any())
+        {
+        <div class="empty-state">
+            <i class="fa-solid fa-folder-open" style="font-size: 64px; color: #ccc; margin-bottom: 20px;"></i>
+            <p>No budgets found. Create your first monthly budget to get started!</p>
+            <a asp-page="Create" class="btn btn-primary">
+                <i class="fa-solid fa-plus"></i> Create Budget
+            </a>
         </div>
+        }
+        else
+        {
+        <div class="budget-section">
+            <h2 class="budget-section-title">
+                <i class="fa-solid fa-calendar-days"></i> MONTHLY BUDGETS
+            </h2>
 
-        <!-- Quick Stats -->
-        <div class="quick-stats">
-            <div class="stat-card">
-                <div class="stat-icon income-icon">
-                    <i class="fa-solid fa-arrow-trend-up"></i>
-                </div>
-                <div class="stat-info">
-                    <h3>$@Model.CurrentMonthIncome.ToString("N2")</h3>
-                    <p>Total Income</p>
-                    <small>This Month</small>
-                </div>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon expense-icon">
-                    <i class="fa-solid fa-arrow-trend-down"></i>
-                </div>
-                <div class="stat-info">
-                    <h3>$@Math.Abs(Model.CurrentMonthExpenses).ToString("N2")</h3>
-                    <p>Total Expenses</p>
-                    <small>This Month</small>
-                </div>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon balance-icon">
-                    <i class="fa-solid fa-piggy-bank"></i>
-                </div>
-                <div class="stat-info">
-                    <h3>$@Model.NetBalance.ToString("N2")</h3>
-                    <p>Net Balance</p>
-                    <small>This Month</small>
-                </div>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon transaction-icon">
-                    <i class="fa-solid fa-receipt"></i>
-                </div>
-                <div class="stat-info">
-                    <h3>@Model.TotalTransactions</h3>
-                    <p>Transactions</p>
-                    <small>This Month</small>
-                </div>
-            </div>
-        </div>
-
-        <!-- Main Navigation Cards -->
-        <div class="nav-cards">
-            <div class="nav-card budget-card">
-                <div class="nav-card-icon">
-                    <i class="fa-solid fa-chart-pie"></i>
-                </div>
-                <h3>Monthly Budget</h3>
-                <p>Set and manage your total monthly budget</p>
-                <div class="nav-card-stats">
-                    <i class="fa-solid fa-folder"></i>
-                    <span>@Model.TotalBudgets Budget(s)</span>
-                </div>
-                <a asp-page="/Budgets/Index" class="btn btn-primary">
-                    <i class="fa-solid fa-arrow-right"></i> Manage Budget
-                </a>
-            </div>
-
-            <div class="nav-card expense-card">
-                <div class="nav-card-icon">
-                    <i class="fa-solid fa-credit-card"></i>
-                </div>
-                <h3>Track Expenses</h3>
-                <p>Record and categorize your spending</p>
-                <div class="nav-card-stats">
-                    <i class="fa-solid fa-list"></i>
-                    <span>@Model.TotalExpenseTransactions Expense(s)</span>
-                </div>
-                <a asp-page="/Expenses/Index" class="btn btn-success">
-                    <i class="fa-solid fa-arrow-right"></i> View Expenses
-                </a>
-            </div>
-
-            <div class="nav-card reports-card">
-                <div class="nav-card-icon">
-                    <i class="fa-solid fa-chart-line"></i>
-                </div>
-                <h3>View Reports</h3>
-                <p>Analyze spending patterns and trends</p>
-                <div class="nav-card-stats">
-                    <i class="fa-solid fa-tags"></i>
-                    <span>@Model.TotalCategories Categories</span>
-                </div>
-                <a asp-page="/Reports/Index" class="btn btn-secondary">
-                    <i class="fa-solid fa-arrow-right"></i> View Reports
-                </a>
-            </div>
-        </div>
-
-        <!-- Recent Activity Section -->
-        <div class="recent-activity">
-            <div class="section-header">
-                <h3><i class="fa-solid fa-clock-rotate-left"></i> Recent Transactions</h3>
-            </div>
-
-            @if (Model.RecentTransactions.Any())
-            {
-            <div class="activity-list">
-                @foreach (var expense in Model.RecentTransactions.Take(5))
-                    {
-                        var isExpense = expense.Amount < 0;
-
-                <div class="activity-item">
-                    <div class="activity-icon @(isExpense ? "icon-expense" : "icon-income")">
-                        <i class="fa-solid @(isExpense ? "fa-circle-minus" : "fa-circle-plus")"></i>
-                    </div>
-                    <div class="activity-info">
-                        <div class="activity-category">
-                            <i class="fa-solid fa-tag"></i>
-                            @(expense.Category?.Name ?? "Uncategorized")
-                        </div>
-                        <div class="activity-description">@(expense.Description ?? "No description")</div>
-                        <div class="activity-date">
-                            <i class="fa-regular fa-calendar"></i>
-                            @expense.Date.ToString("MMM dd, yyyy")
-                        </div>
-                    </div>
-                    <div class="activity-amount @(isExpense ? "amount-expense" : "amount-income")">
-                        @(isExpense ? "-" : "+")$@Math.Abs(expense.Amount).ToString("N2")
-                    </div>
-                </div>
-                    }
-            </div>
-
-            <div class="view-all">
-                <a asp-page="/Expenses/Index" class="btn btn-primary">
-                    <i class="fa-solid fa-list"></i> View All Transactions
-                </a>
-            </div>
+            @{
+                    string[] iconClasses = { "fa-film", "fa-utensils", "fa-gas-pump", "fa-shopping-cart", "fa-house", "fa-wallet" };
+                    int iconIndex = 0;
             }
-            else
-            {
-            <div class="empty-state">
-                <i class="fa-solid fa-inbox" style="font-size: 48px; color: #ccc; margin-bottom: 15px;"></i>
-                <p>No transactions yet. Start tracking your expenses!</p>
-                <a asp-page="/Expenses/Create" class="btn btn-primary">
-                    <i class="fa-solid fa-plus"></i> Add First Expense
-                </a>
-            </div>
-            }
-        </div>
+            @foreach (var budget in Model.Budgets)
+                {
+                    var spent = 0m;
+                    var percentage = budget.Amount > 0 ? (int)((spent / budget.Amount) * 100) : 0;
+                    var residual = budget.Amount - spent;
+                    var monthName = System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetMonthName(budget.Month);
 
-        <!-- Quick Actions -->
-        <div class="quick-actions">
-            <h3><i class="fa-solid fa-bolt"></i> Quick Actions</h3>
-            <div class="action-buttons">
-                <a asp-page="/Expenses/Create" class="action-btn">
-                    <span class="action-icon">
-                        <i class="fa-solid fa-plus-circle"></i>
+            <div class="budget-card">
+                <div class="budget-card-header">
+                    <div class="budget-icon budget-icon-@((iconIndex % 6) + 1)">
+                        <i class="fa-solid @iconClasses[iconIndex % 6]"></i>
+                    </div>
+                    <div class="budget-info">
+                        <div class="budget-category">@monthName @budget.Year Budget</div>
+                    </div>
+                </div>
+
+                <div class="budget-dates">
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        @(new DateTime(budget.Year, budget.Month, 1).ToString("MMM dd, yyyy"))
                     </span>
-                    <span>Add Expense</span>
-                </a>
-                <a asp-page="/Budgets/Create" class="action-btn">
-                    <span class="action-icon">
-                        <i class="fa-solid fa-chart-simple"></i>
+                    <span class="budget-progress-percentage">@percentage%</span>
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        @(new DateTime(budget.Year, budget.Month, DateTime.DaysInMonth(budget.Year, budget.Month)).ToString("MMM dd, yyyy"))
                     </span>
-                    <span>Create Budget</span>
-                </a>
-                <a asp-page="/Reports/Index" class="action-btn">
-                    <span class="action-icon">
-                        <i class="fa-solid fa-gauge-high"></i>
+                </div>
+
+                <div class="budget-progress">
+                    <div class="budget-progress-bar">
+                        <div class="budget-progress-fill" style="width: @percentage%"></div>
+                    </div>
+                </div>
+
+                <div class="budget-amounts">
+                    <span class="budget-spent">
+                        <i class="fa-solid fa-circle-minus"></i> $@spent.ToString("N2")
                     </span>
-                    <span>View Dashboard</span>
-                </a>
+                    <span class="budget-total">
+                        <i class="fa-solid fa-wallet"></i> $@budget.Amount.ToString("N2")
+                    </span>
+                </div>
+
+                <div class="budget-residual">
+                    <i class="fa-solid fa-piggy-bank"></i> Residual amount: $@residual.ToString("N2")
+                </div>
+
+                <div class="budget-actions">
+                    <a asp-page="Edit" asp-route-id="@budget.BudgetId" class="budget-action-btn" title="Edit">
+                        <i class="fa-solid fa-pen-to-square"></i>
+                    </a>
+                    <a asp-page="Delete" asp-route-id="@budget.BudgetId" class="budget-action-btn" title="Delete">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </a>
+                </div>
+            </div>
+
+                    iconIndex++;
+                }
+
+            <div class="budget-summary">
+                <i class="fa-solid fa-calculator"></i> Total: $@Model.Budgets.Sum(b => b.Amount).ToString("N2")
             </div>
         </div>
+        }
 
+        <a asp-page="Create" class="btn-add-budget" title="Add Budget">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+
+        <div class="mt-4">
+            <a asp-page="/Index" class="btn btn-secondary">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
     </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

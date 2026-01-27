@@ -1,0 +1,317 @@
+/* Budget Page Styles */
+.budget-header {
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: white;
+    padding: 20px;
+    margin: -20px -20px 20px -20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+    .budget-header h1 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+.budget-container {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.budget-section {
+    margin-bottom: 40px;
+}
+
+.budget-section-title {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 30px 0 20px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.budget-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    transition: box-shadow 0.3s ease;
+}
+
+    .budget-card:hover {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+.budget-card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.budget-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.budget-icon-1 {
+    background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
+}
+
+.budget-icon-2 {
+    background: linear-gradient(135deg, #ff5722 0%, #e64a19 100%);
+}
+
+.budget-icon-3 {
+    background: linear-gradient(135deg, #ffc107 0%, #ffa000 100%);
+}
+
+.budget-icon-4 {
+    background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+}
+
+.budget-icon-5 {
+    background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%);
+}
+
+.budget-icon-6 {
+    background: linear-gradient(135deg, #9c27b0 0%, #7b1fa2 100%);
+}
+
+.budget-info {
+    flex-grow: 1;
+}
+
+.budget-category {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.budget-dates {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.budget-progress {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.budget-progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.budget-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4caf50 0%, #66bb6a 100%);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.budget-progress-percentage {
+    position: absolute;
+    top: -20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #666;
+}
+
+.budget-amounts {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.budget-spent {
+    font-weight: 600;
+    color: #333;
+}
+
+.budget-total {
+    font-weight: 600;
+    color: #333;
+}
+
+.budget-residual {
+    font-size: 14px;
+    color: #666;
+    margin-top: 8px;
+}
+
+.budget-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.budget-action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    color: #666;
+}
+
+    .budget-action-btn:hover {
+        background-color: #f0f0f0;
+    }
+
+    .budget-action-btn i {
+        font-size: 18px;
+    }
+
+.btn-add-budget {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: white;
+    border: none;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .btn-add-budget:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 16px rgba(33, 150, 243, 0.5);
+    }
+
+.budget-summary {
+    text-align: right;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+    .empty-state p {
+        color: #999;
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+/* Form Styles */
+.budget-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #333;
+    }
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+    .form-control:focus {
+        outline: none;
+        border-color: #2196F3;
+        box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+    }
+
+.btn-primary {
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+    }
+
+.btn-secondary {
+    background: #f5f5f5;
+    color: #666;
+    padding: 12px 30px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    .btn-secondary:hover {
+        background: #e0e0e0;
+    }
+
+.btn-success {
+    background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+    color: white;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+    color: white;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+    color: white;
+}
