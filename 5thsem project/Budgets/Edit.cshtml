@@ -1,0 +1,81 @@
+﻿@page "{id:int}"
+@model FinanceExpenseTracker.Pages.Budgets.EditModel
+@{
+    ViewData["Title"] = "Edit Budget";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/budget.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+    <div class="budget-header">
+        <h1><i class="fas fa-edit"></i> Edit Budget</h1>
+    </div>
+
+    <div class="budget-container">
+        <div class="budget-form">
+            <form method="post">
+                <input type="hidden" asp-for="Budget.BudgetId" />
+
+                <div class="form-group">
+                    <label asp-for="Budget.Month">
+                        <i class="fas fa-calendar-alt"></i> Month
+                    </label>
+                    <select asp-for="Budget.Month" class="form-control">
+                        <option value="">-- Select Month --</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                    </select>
+                    <span asp-validation-for="Budget.Month" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Budget.Year">
+                        <i class="fas fa-calendar"></i> Year
+                    </label>
+                    <input asp-for="Budget.Year" class="form-control" type="number" min="2020" max="2100" />
+                    <span asp-validation-for="Budget.Year" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Budget.Amount">
+                        <i class="fas fa-dollar-sign"></i> Budget Amount
+                    </label>
+                    <input asp-for="Budget.Amount" class="form-control" type="number" step="0.01" min="0" />
+                    <span asp-validation-for="Budget.Amount" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex gap-2 mt-4">
+                    <button type="submit" class="btn btn-success">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <a asp-page="Index" class="btn btn-secondary">
+                        <i class="fas fa-times"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+</body>
+</html>
