@@ -14,18 +14,18 @@
 </head>
 <body>
     <div class="expense-header">
-        <h1>💸 Expenses & Transactions</h1>
+        <h1>Expenses & Transactions</h1>
     </div>
 
     <div class="expense-container">
         <!-- Summary -->
         <div class="summary-box">
             <span class="summary-label">Total Transactions: @Model.Expenses.Count</span>
-            <span class="summary-value">$@Model.TotalAmount.ToString("N2")</span>
+            <span class="summary-value">Rs. @Model.TotalAmount.ToString("N2")</span>
         </div>
 
         <!-- Add New Button -->
-        <div style="margin-bottom: 20px;">
+        <div class="top-actions">
             <a asp-page="Create" class="btn btn-primary">+ Add New Expense</a>
             <a asp-page="/Index" class="btn btn-secondary">← Back to Home</a>
         </div>
@@ -52,7 +52,7 @@
             </div>
 
             <div class="transaction-amount @(isExpense ? "amount-expense" : "amount-income")">
-                @(isExpense ? "-" : "+")$@Math.Abs(expense.Amount).ToString("N2")
+                @(isExpense ? "-" : "+")Rs. @Math.Abs(expense.Amount).ToString("N2")
             </div>
 
             <div class="transaction-actions">

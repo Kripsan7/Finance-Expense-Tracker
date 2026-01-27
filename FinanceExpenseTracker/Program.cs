@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using FinanceTracker.Data;
+using FinanceExpenseTracker.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

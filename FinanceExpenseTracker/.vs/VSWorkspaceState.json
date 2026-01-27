@@ -1,16 +1,16 @@
 {
   "ExpandedNodes": [
     "",
-    "\\Models",
     "\\Pages",
     "\\Pages\\Budgets",
     "\\Pages\\Expenses",
     "\\Pages\\Reports",
+    "\\Pages\\Shared",
     "\\wwwroot",
     "\\wwwroot\\css",
     "\\wwwroot\\js",
     "\\wwwroot\\lib"
   ],
-  "SelectedNode": "\\Pages\\Index.cshtml",
+  "SelectedNode": "\\Pages\\Expenses\\Create.cshtml",
   "PreviewInSolutionExplorer": false
 }

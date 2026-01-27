@@ -3,6 +3,98 @@
   "WorkspaceRootPath": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Reports\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\reports.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\reports.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Reports\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\expense.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\expense.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\budget.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\budget.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\form.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\form.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_ValidationScriptsPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Shared\\_ValidationScriptsPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -11,8 +103,20 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -31,60 +135,12 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\reports.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\reports.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Reports\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Reports\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Expenses\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -99,28 +155,8 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\expense.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\expense.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\budget.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\budget.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Budgets\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Models\\Budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -143,20 +179,8 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\AppDbContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinanceExpenseTracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -178,212 +202,228 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "home.css",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\home.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\home.css",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\home.css",
-              "RelativeToolTip": "wwwroot\\css\\home.css",
-              "ViewState": "AgIAAIQBAAAAAAAAAAAQwJwBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-27T04:12:55.847Z"
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Expenses\\Index.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Expenses\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T02:41:26.027Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Index.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Budgets\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-26T14:44:56.809Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Index.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml.cs",
-              "RelativeToolTip": "Pages\\Budgets\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T15:00:45.296Z"
+              "Title": "expense.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\expense.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\expense.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\expense.css",
+              "RelativeToolTip": "wwwroot\\css\\expense.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-27T02:45:40.182Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Index.cshtml",
-              "ViewState": "AgIAAKgAAAAAAAAAAAAAALoAAAAlAAAAAAAAAA==",
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Expenses\\Create.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Expenses\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAABfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T07:15:21.041Z",
+              "WhenOpened": "2026-01-27T02:41:55.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Expenses\\Edit.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Expenses\\Edit.cshtml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T02:42:15.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Expenses\\Edit.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Expenses\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T02:42:25.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Expenses\\Delete.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Expenses\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T02:42:47.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Reports\\Index.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Reports\\Index.cshtml",
+              "ViewState": "AgIAALgAAAAAAAAAAAAQwNAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T04:08:02.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "reports.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\reports.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\reports.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\reports.css",
+              "RelativeToolTip": "wwwroot\\css\\reports.css",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAQwL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-27T04:09:08.911Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml.cs",
-              "RelativeToolTip": "Pages\\Index.cshtml.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Reports\\Index.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Reports\\Index.cshtml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T07:15:26.634Z"
+              "WhenOpened": "2026-01-27T04:08:14.185Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Delete.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Budgets\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T15:57:50.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Edit.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Budgets\\Edit.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAB8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T15:56:10.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Index.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Budgets\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T14:44:56.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "budget.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\budget.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\budget.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\budget.css",
+              "RelativeToolTip": "wwwroot\\css\\budget.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-26T15:29:43.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "form.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\form.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\form.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\form.css",
+              "RelativeToolTip": "wwwroot\\css\\form.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-27T17:42:59.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml",
               "RelativeDocumentMoniker": "Pages\\Budgets\\Create.cshtml",
               "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml",
               "RelativeToolTip": "Pages\\Budgets\\Create.cshtml",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADIAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-26T15:54:24.797Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Create.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Create.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml.cs",
-              "RelativeToolTip": "Pages\\Budgets\\Create.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T15:54:45.657Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Delete.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Delete.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml.cs",
-              "RelativeToolTip": "Pages\\Budgets\\Delete.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T02:12:28.321Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Edit.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml.cs",
-              "RelativeToolTip": "Pages\\Budgets\\Edit.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T15:56:29.437Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T07:16:04.405Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "reports.css",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\reports.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\reports.css",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\reports.css",
-              "RelativeToolTip": "wwwroot\\css\\reports.css",
-              "ViewState": "AgIAAOYAAAAAAAAAAAAQwP4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-27T04:09:08.911Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Reports\\Index.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml.cs",
-              "RelativeToolTip": "Pages\\Reports\\Index.cshtml.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAYwGsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T04:08:14.185Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Reports\\Index.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Reports\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Reports\\Index.cshtml",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAQwHgAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-27T04:08:02.466Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Delete.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Expenses\\Delete.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml.cs",
-              "RelativeToolTip": "Pages\\Expenses\\Delete.cshtml.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAowDIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T02:42:59.484Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Expenses\\Delete.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml",
-              "RelativeToolTip": "Pages\\Expenses\\Delete.cshtml",
-              "ViewState": "AgIAABwAAAAAAAAAAAAiwDMAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-27T02:42:47.04Z"
+              "WhenOpened": "2026-01-26T15:54:24.797Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Expenses\\Edit.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml.cs",
-              "RelativeToolTip": "Pages\\Expenses\\Edit.cshtml.cs",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAowGwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T02:42:15.29Z"
+              "Title": "home.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\home.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\home.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\home.css",
+              "RelativeToolTip": "wwwroot\\css\\home.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-27T04:12:55.847Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Expenses\\Edit.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Edit.cshtml",
-              "RelativeToolTip": "Pages\\Expenses\\Edit.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAiwCIAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-27T02:42:25.077Z"
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-25T07:32:28.227Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -395,23 +435,215 @@
               "RelativeToolTip": "Pages\\Expenses\\Index.cshtml.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAowB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T02:41:46.277Z"
+              "WhenOpened": "2026-01-27T02:41:46.277Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Expenses\\Index.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Expenses\\Index.cshtml",
-              "ViewState": "AgIAACsAAAAAAAAAAAAiwEIAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-27T02:41:26.027Z"
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-25T07:15:32.908Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T07:16:04.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T17:07:53.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Error.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T17:17:57.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T07:15:21.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T07:15:26.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Privacy.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T17:17:45.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Privacy.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Privacy.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Privacy.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Privacy.cshtml.cs",
+              "RelativeToolTip": "Pages\\Privacy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T17:17:44.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T17:17:41.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Error.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T15:09:53.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T15:23:47.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Edit.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Budgets\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T15:56:29.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Delete.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Budgets\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T02:12:28.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Create.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Budgets\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T15:54:45.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Budgets\\Index.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Budgets\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T15:00:45.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Expenses\\Delete.cshtml.cs",
+              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Expenses\\Delete.cshtml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T02:42:59.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
               "Title": "Create.cshtml.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Expenses\\Create.cshtml.cs",
@@ -423,19 +655,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Expenses\\Create.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Expenses\\Create.cshtml",
-              "RelativeToolTip": "Pages\\Expenses\\Create.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAQwB4AAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-27T02:41:55.884Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 35,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
@@ -447,7 +667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 37,
               "Title": "Expense.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Models\\Expense.cs",
               "RelativeDocumentMoniker": "Models\\Expense.cs",
@@ -459,7 +679,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 36,
               "Title": "Category.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Models\\Category.cs",
               "RelativeDocumentMoniker": "Models\\Category.cs",
@@ -471,55 +691,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "expense.css",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\expense.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\expense.css",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\expense.css",
-              "RelativeToolTip": "wwwroot\\css\\expense.css",
-              "ViewState": "AgIAAN8AAAAAAAAAAAAQwPcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-27T02:45:40.182Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Edit.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Edit.cshtml",
-              "RelativeToolTip": "Pages\\Budgets\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-26T15:56:10.581Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Budgets\\Delete.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\Delete.cshtml",
-              "RelativeToolTip": "Pages\\Budgets\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-26T15:57:50.539Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "budget.css",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\budget.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\budget.css",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\budget.css",
-              "RelativeToolTip": "wwwroot\\css\\budget.css",
-              "ViewState": "AgIAACUBAAAAAAAAAAAQwD0BAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-26T15:29:43.098Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 38,
               "Title": "NewFile",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Budgets\\NewFile",
               "RelativeDocumentMoniker": "Pages\\Budgets\\NewFile",
@@ -531,19 +703,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\_ViewImports.cshtml",
-              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-26T15:23:47.363Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 40,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -555,7 +715,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 41,
               "Title": "20260125070703_InitialCreate.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Migrations\\20260125070703_InitialCreate.cs",
               "RelativeDocumentMoniker": "Migrations\\20260125070703_InitialCreate.cs",
@@ -567,7 +727,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 42,
               "Title": "20260125070703_InitialCreate.Designer.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Migrations\\20260125070703_InitialCreate.Designer.cs",
               "RelativeDocumentMoniker": "Migrations\\20260125070703_InitialCreate.Designer.cs",
@@ -579,7 +739,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 39,
               "Title": "Budget.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Models\\Budget.cs",
               "RelativeDocumentMoniker": "Models\\Budget.cs",
@@ -591,7 +751,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 43,
               "Title": "AppDbContextModelSnapshot.cs",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Migrations\\AppDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
@@ -603,19 +763,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "Error.cshtml.cs",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Error.cshtml.cs",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Error.cshtml.cs",
-              "RelativeToolTip": "Pages\\Error.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T15:09:53.394Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 44,
               "Title": "FinanceExpenseTracker.csproj",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\FinanceExpenseTracker.csproj",
               "RelativeDocumentMoniker": "FinanceExpenseTracker.csproj",
@@ -627,31 +775,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "_Layout.cshtml.css",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml.css",
-              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml.css",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Pages\\Shared\\_Layout.cshtml.css",
-              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-25T07:15:32.908Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "site.css",
-              "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "wwwroot\\css\\site.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-25T07:32:28.227Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 45,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -663,7 +787,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 46,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
@@ -675,7 +799,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 47,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\Razor-Tracker\\Finance-Expense-Tracker\\FinanceExpenseTracker\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",

@@ -17,11 +17,7 @@ namespace FinanceExpenseTracker.Pages.Reports
         public decimal TotalIncome { get; set; }
         public decimal TotalExpenses { get; set; }
         public decimal NetBalance { get; set; }
-        public int IncomeTransactionCount { get; set; }
-        public int ExpenseTransactionCount { get; set; }
 
-        public Budget? CurrentMonthBudget { get; set; }
-        public List<Expense> RecentTransactions { get; set; } = new List<Expense>();
         public List<CategorySummaryViewModel> CategorySummary { get; set; } = new List<CategorySummaryViewModel>();
         public List<DailySummaryViewModel> Last7DaysData { get; set; } = new List<DailySummaryViewModel>();
 
@@ -29,10 +25,6 @@ namespace FinanceExpenseTracker.Pages.Reports
         {
             var currentMonth = DateTime.Now.Month;
             var currentYear = DateTime.Now.Year;
-
-            // Get current month's budget
-            CurrentMonthBudget = await _context.Budgets
-                .FirstOrDefaultAsync(b => b.Month == currentMonth && b.Year == currentYear);
 
             // Get all expenses for current month
             var currentMonthExpenses = await _context.Expenses
@@ -45,19 +37,9 @@ namespace FinanceExpenseTracker.Pages.Reports
             TotalExpenses = currentMonthExpenses.Where(e => e.Amount < 0).Sum(e => e.Amount);
             NetBalance = TotalIncome + TotalExpenses; // TotalExpenses is negative
 
-            IncomeTransactionCount = currentMonthExpenses.Count(e => e.Amount > 0);
-            ExpenseTransactionCount = currentMonthExpenses.Count(e => e.Amount < 0);
-
-            // Recent transactions
-            RecentTransactions = await _context.Expenses
-                .Include(e => e.Category)
-                .OrderByDescending(e => e.Date)
-                .Take(10)
-                .ToListAsync();
-
-            // Category summary
+            // Category summary (only expenses)
             CategorySummary = currentMonthExpenses
-                .Where(e => e.Amount < 0) // Only expenses
+                .Where(e => e.Amount < 0)
                 .GroupBy(e => e.Category?.Name ?? "Uncategorized")
                 .Select(g => new CategorySummaryViewModel
                 {
@@ -65,9 +47,10 @@ namespace FinanceExpenseTracker.Pages.Reports
                     TotalAmount = g.Sum(e => e.Amount),
                     TransactionCount = g.Count()
                 })
+                .OrderByDescending(c => Math.Abs(c.TotalAmount))
                 .ToList();
 
-            // Last 7 days contents
+            // Last 7 days data for line chart
             var sevenDaysAgo = DateTime.Now.AddDays(-6).Date;
             var last7Days = await _context.Expenses
                 .Where(e => e.Date >= sevenDaysAgo)
@@ -82,7 +65,7 @@ namespace FinanceExpenseTracker.Pages.Reports
                     return new DailySummaryViewModel
                     {
                         Date = date,
-                        DayName = date.ToString("ddd dd"),
+                        DayName = date.ToString("MMM dd"),
                         Income = dayExpenses.Where(e => e.Amount > 0).Sum(e => e.Amount),
                         Expenses = dayExpenses.Where(e => e.Amount < 0).Sum(e => e.Amount)
                     };

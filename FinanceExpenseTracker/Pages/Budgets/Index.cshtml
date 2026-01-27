@@ -1,0 +1,63 @@
+﻿@page
+@model FinanceExpenseTracker.Pages.Budgets.IndexModel
+@{
+    ViewData["Title"] = "Budgets";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/budget.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+    <div class="budget-header">
+        <h1>Monthly Budgets</h1>
+    </div>
+
+    <div class="budget-container">
+        <div class="top-actions">
+            <a asp-page="Create" class="btn btn-primary">+ Create New Budget</a>
+            <a asp-page="/Index" class="btn btn-secondary">← Back to Home</a>
+        </div>
+
+        @if (Model.Budgets == null || !Model.Budgets.Any())
+        {
+        <div class="empty-state">
+            <p>No budgets found. Create your first monthly budget to get started!</p>
+            <a asp-page="Create" class="btn btn-primary">Create Budget</a>
+        </div>
+        }
+        else
+        {
+        <div class="budget-list">
+            @foreach (var budget in Model.Budgets)
+                {
+                    var monthName = System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetMonthName(budget.Month);
+
+            <div class="budget-card">
+                <div class="budget-info">
+                    <div class="budget-month">@monthName @budget.Year</div>
+                    <div class="budget-amount">Rs.@budget.Amount.ToString("N2")</div>
+                    <div class="budget-date">Created: @budget.CreatedDate.ToString("MMM dd, yyyy")</div>
+                </div>
+
+                <div class="budget-actions">
+                    <a asp-page="Edit" asp-route-id="@budget.BudgetId" class="btn btn-edit">Edit</a>
+                    <a asp-page="Delete" asp-route-id="@budget.BudgetId" class="btn btn-delete">Delete</a>
+                </div>
+            </div>
+                }
+        </div>
+
+        <div class="budget-summary">
+            Total Budget Amount: Rs.@Model.Budgets.Sum(b => b.Amount).ToString("N2")
+        </div>
+        }
+    </div>
+</body>
+</html>

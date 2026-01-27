@@ -11,41 +11,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"]</title>
     <link rel="stylesheet" href="~/css/expense.css" />
+    <link rel="stylesheet" href="~/css/form.css" />
 </head>
 <body>
     <div class="expense-header">
-        <h1>💸 Add New Expense</h1>
+        <h1>Add New Expense</h1>
     </div>
 
     <div class="expense-container">
-        <div class="expense-form">
-            <h2>Create Expense</h2>
-
+        <div class="budget-form">
             <form method="post">
                 <div class="form-group">
                     <label asp-for="ExpenseInput.CategoryName">Category</label>
-                    <input asp-for="ExpenseInput.CategoryName" type="text" class="form-control" placeholder="e.g., Food, Transport, Entertainment" list="categoryList" />
+                    <input asp-for="ExpenseInput.CategoryName" type="text" class="form-control" list="categoryList" />
                     <datalist id="categoryList">
                         @foreach (var category in Model.ExistingCategories)
                         {
                         <option value="@category.Name"></option>
-                        }
+                            }
                     </datalist>
-                    <small style="color: #666;">Type a category name. If it doesn't exist, it will be created automatically.</small>
+                    <small style="color: #666; font-size: 12px;">Type a category name. If it doesn't exist, it will be created automatically.</small>
                     <br />
-                    <span asp-validation-for="ExpenseInput.CategoryName" style="color: red; font-size: 12px;"></span>
+                    <span asp-validation-for="ExpenseInput.CategoryName" class="error-message"></span>
                 </div>
 
                 <div class="form-group">
-                    <label asp-for="ExpenseInput.Amount">Amount ($)</label>
+                    <label asp-for="ExpenseInput.Amount">Amount (Rs.)</label>
                     <input asp-for="ExpenseInput.Amount" type="number" step="0.01" class="form-control" placeholder="0.00" />
-                    <span asp-validation-for="ExpenseInput.Amount" style="color: red; font-size: 12px;"></span>
+                    <span asp-validation-for="ExpenseInput.Amount" class="error-message"></span>
                 </div>
 
                 <div class="form-group">
                     <label asp-for="ExpenseInput.Date">Date</label>
                     <input asp-for="ExpenseInput.Date" type="date" class="form-control" />
-                    <span asp-validation-for="ExpenseInput.Date" style="color: red; font-size: 12px;"></span>
+                    <span asp-validation-for="ExpenseInput.Date" class="error-message"></span>
                 </div>
 
                 <div class="form-group">
