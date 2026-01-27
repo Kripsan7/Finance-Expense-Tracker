@@ -1,4 +1,4 @@
-namespace FinanceTracker.Models
+namespace FinanceExpenseTracker.Models
 {
     public class Budget
     {

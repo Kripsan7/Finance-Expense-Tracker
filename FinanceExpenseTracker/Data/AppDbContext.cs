@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using FinanceTracker.Models;
+using FinanceExpenseTracker.Models;
 
-namespace FinanceTracker.Data
+namespace FinanceExpenseTracker.Data
 {
     public class AppDbContext: DbContext
     {

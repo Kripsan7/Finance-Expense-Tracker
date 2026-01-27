@@ -1,0 +1,67 @@
+﻿@page
+@model FinanceExpenseTracker.Pages.Expenses.IndexModel
+@{
+    ViewData["Title"] = "Expenses";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/expense.css" />
+</head>
+<body>
+    <div class="expense-header">
+        <h1>💸 Expenses & Transactions</h1>
+    </div>
+
+    <div class="expense-container">
+        <!-- Summary -->
+        <div class="summary-box">
+            <span class="summary-label">Total Transactions: @Model.Expenses.Count</span>
+            <span class="summary-value">$@Model.TotalAmount.ToString("N2")</span>
+        </div>
+
+        <!-- Add New Button -->
+        <div style="margin-bottom: 20px;">
+            <a asp-page="Create" class="btn btn-primary">+ Add New Expense</a>
+            <a asp-page="/Index" class="btn btn-secondary">← Back to Home</a>
+        </div>
+
+        <!-- Transaction List -->
+        @if (Model.Expenses == null || !Model.Expenses.Any())
+        {
+        <div class="empty-state">
+            <p>No transactions found. Start tracking your expenses!</p>
+            <a asp-page="Create" class="btn btn-primary">Add First Expense</a>
+        </div>
+        }
+        else
+        {
+        @foreach (var expense in Model.Expenses)
+            {
+                var isExpense = expense.Amount < 0;
+
+        <div class="transaction-card">
+            <div class="transaction-info">
+                <div class="transaction-date">@expense.Date.ToString("MMM dd, yyyy")</div>
+                <div class="transaction-category">@(expense.Category?.Name ?? "Uncategorized")</div>
+                <div class="transaction-description">@(expense.Description ?? "No description")</div>
+            </div>
+
+            <div class="transaction-amount @(isExpense ? "amount-expense" : "amount-income")">
+                @(isExpense ? "-" : "+")$@Math.Abs(expense.Amount).ToString("N2")
+            </div>
+
+            <div class="transaction-actions">
+                <a asp-page="Edit" asp-route-id="@expense.ExpenseId" class="btn btn-warning btn-sm">Edit</a>
+                <a asp-page="Delete" asp-route-id="@expense.ExpenseId" class="btn btn-danger btn-sm">Delete</a>
+            </div>
+        </div>
+            }
+        }
+    </div>
+</body>
+</html>

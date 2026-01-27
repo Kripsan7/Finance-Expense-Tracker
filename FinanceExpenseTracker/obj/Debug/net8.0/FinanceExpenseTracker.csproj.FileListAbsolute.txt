@@ -1,5 +1,6 @@
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\appsettings.Development.json
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\appsettings.json
+D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\libman.json
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\FinanceExpenseTracker.staticwebassets.runtime.json
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\FinanceExpenseTracker.staticwebassets.endpoints.json
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\FinanceExpenseTracker.exe
@@ -137,4 +138,3 @@ D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net8.0\
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net8.0\FinanceExpenseTracker.pdb
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net8.0\FinanceExpenseTracker.genruntimeconfig.cache
 D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\obj\Debug\net8.0\ref\FinanceExpenseTracker.dll
-D:\Razor-Tracker\Finance-Expense-Tracker\FinanceExpenseTracker\bin\Debug\net8.0\libman.json
