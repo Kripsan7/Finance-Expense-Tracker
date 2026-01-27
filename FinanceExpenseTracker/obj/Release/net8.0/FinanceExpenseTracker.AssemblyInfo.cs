@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinanceExpenseTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14df7c408acd7832eed9dab07648455e21bb1d0b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f248c319002bcd7f1f805f1b2fd852517a5cd2e6")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinanceExpenseTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinanceExpenseTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
