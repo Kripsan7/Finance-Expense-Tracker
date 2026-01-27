@@ -67,7 +67,7 @@ namespace FinanceExpenseTracker.Pages.Reports
                 })
                 .ToList();
 
-            // Last 7 days content
+            // Last 7 days contents
             var sevenDaysAgo = DateTime.Now.AddDays(-6).Date;
             var last7Days = await _context.Expenses
                 .Where(e => e.Date >= sevenDaysAgo)
