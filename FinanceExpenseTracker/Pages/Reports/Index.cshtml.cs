@@ -20,6 +20,12 @@ namespace FinanceExpenseTracker.Pages.Reports
 
         public List<CategorySummaryViewModel> CategorySummary { get; set; } = new List<CategorySummaryViewModel>();
         public List<DailySummaryViewModel> Last7DaysData { get; set; } = new List<DailySummaryViewModel>();
+        // Precomputed arrays for charts (LINQ extraction)
+        public List<string> SpendingLabels { get; set; } = new List<string>();
+        public List<decimal> SpendingExpenses { get; set; } = new List<decimal>();
+
+        public List<string> CategoryLabels { get; set; } = new List<string>();
+        public List<decimal> CategoryTotals { get; set; } = new List<decimal>();
 
         public async Task OnGetAsync()
         {
@@ -38,17 +44,30 @@ namespace FinanceExpenseTracker.Pages.Reports
             NetBalance = TotalIncome + TotalExpenses; // TotalExpenses is negative
 
             // Category summary (only expenses)
-            CategorySummary = currentMonthExpenses
+            var catSummary = currentMonthExpenses
                 .Where(e => e.Amount < 0)
                 .GroupBy(e => e.Category?.Name ?? "Uncategorized")
-                .Select(g => new CategorySummaryViewModel
+                .Select(g => new
                 {
-                    CategoryName = g.Key,
-                    TotalAmount = g.Sum(e => e.Amount),
-                    TransactionCount = g.Count()
+                    Name = g.Key,
+                    Total = g.Sum(e => e.Amount),
+                    Count = g.Count()
                 })
-                .OrderByDescending(c => Math.Abs(c.TotalAmount))
+                .OrderByDescending(c => Math.Abs(c.Total))
                 .ToList();
+
+            CategorySummary = catSummary
+                .Select(c => new CategorySummaryViewModel
+                {
+                    CategoryName = c.Name,
+                    TotalAmount = c.Total,
+                    TransactionCount = c.Count
+                })
+                .ToList();
+
+            // Extract labels and totals for category chart using LINQ
+            CategoryLabels = catSummary.Select(c => c.Name).ToList();
+            CategoryTotals = catSummary.Select(c => Math.Abs(c.Total)).ToList();
 
             // Last 7 days data for line chart
             var sevenDaysAgo = DateTime.Now.AddDays(-6).Date;
@@ -71,6 +90,10 @@ namespace FinanceExpenseTracker.Pages.Reports
                     };
                 })
                 .ToList();
+
+            // Extract labels and expenses for spending chart using LINQ
+            SpendingLabels = Last7DaysData.Select(d => d.DayName).ToList();
+            SpendingExpenses = Last7DaysData.Select(d => Math.Abs(d.Expenses)).ToList();
         }
 
         public class CategorySummaryViewModel

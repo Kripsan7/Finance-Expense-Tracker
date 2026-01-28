@@ -5,6 +5,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorPages();
+builder.Environment.EnvironmentName = "Development";
 
 // adds DbContext
 builder.Services.AddDbContext<AppDbContext>(options =>

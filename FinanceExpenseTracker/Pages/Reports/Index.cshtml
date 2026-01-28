@@ -11,7 +11,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"]</title>
     <link rel="stylesheet" href="~/css/reports.css" />
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <div class="reports-header">
@@ -19,7 +18,6 @@
     </div>
 
     <div class="reports-container">
-
         <!-- Summary Cards -->
         <div class="summary-cards">
             <div class="summary-card">
@@ -41,169 +39,78 @@
             </div>
         </div>
 
+
+
         <!-- Charts Section -->
         <div class="charts-section">
-
-            <!-- Spending Over Time Chart -->
             <div class="chart-box">
                 <h3>Spending Over Time</h3>
-                <canvas id="spendingChart"></canvas>
+                <canvas id="spendingChart" width="400" height="200"></canvas>
             </div>
 
-            <!-- Category Breakdown Pie Chart -->
             <div class="chart-box">
                 <h3>Expenses by Category</h3>
-                <canvas id="categoryChart"></canvas>
+                <canvas id="categoryChart" width="400" height="200"></canvas>
             </div>
-
         </div>
 
-        <!-- Navigation Links -->
         <div class="nav-links">
             <a asp-page="/Index" class="btn btn-secondary">← Back to Home</a>
             <a asp-page="/Expenses/Index" class="btn btn-primary">View Expenses</a>
             <a asp-page="/Budgets/Index" class="btn btn-primary">Manage Budgets</a>
         </div>
-
     </div>
 
+    <!-- Load Chart.js FIRST -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
     <script>
-        // Spending Over Time Chart Data
-        const spendingData = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Last7DaysData));
+        // Prepare data arrays serialized from server
+        const spendingLabels = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.SpendingLabels));
+        const spendingExpenses = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.SpendingExpenses));
 
-        // Category Breakdown Data
-        const categoryData = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.CategorySummary));
+        const categoryLabels = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.CategoryLabels));
+        const categoryTotals = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.CategoryTotals));
 
-        // Spending Over Time Line Chart
-        const ctx1 = document.getElementById('spendingChart').getContext('2d');
-        new Chart(ctx1, {
-            type: 'line',
-            data: {
-                labels: spendingData.map(d => d.dayName),
-                datasets: [{
-                    label: 'Money Spent (Rs.)',
-                    data: spendingData.map(d => Math.abs(d.expenses)),
-                    borderColor: '#e74c3c',
-                    backgroundColor: 'rgba(231, 76, 60, 0.1)',
-                    borderWidth: 3,
-                    fill: true,
-                    tension: 0.4,
-                    pointRadius: 5,
-                    pointBackgroundColor: '#e74c3c',
-                    pointBorderColor: '#fff',
-                    pointBorderWidth: 2
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: true,
-                plugins: {
-                    legend: {
-                        display: true,
-                        position: 'top',
-                        labels: {
-                            font: {
-                                size: 14,
-                                family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif'
-                            }
-                        }
-                    },
-                    tooltip: {
-                        callbacks: {
-                            label: function(context) {
-                                return 'Rs. ' + context.parsed.y.toFixed(2);
-                            }
-                        }
-                    }
+        // Line chart
+        const ctx1 = document.getElementById('spendingChart');
+        if (ctx1) {
+            new Chart(ctx1, {
+                type: 'line',
+                data: {
+                    labels: spendingLabels,
+                    datasets: [{
+                        label: 'Money Spent (Rs.)',
+                        data: spendingExpenses,
+                        borderColor: '#e74c3c',
+                        backgroundColor: 'rgba(231, 76, 60, 0.1)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.4
+                    }]
                 },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        ticks: {
-                            callback: function(value) {
-                                return 'Rs. ' + value;
-                            },
-                            font: {
-                                size: 12,
-                                family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif'
-                            }
-                        },
-                        grid: {
-                            color: 'rgba(0, 0, 0, 0.05)'
-                        }
-                    },
-                    x: {
-                        ticks: {
-                            font: {
-                                size: 12,
-                                family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif'
-                            }
-                        },
-                        grid: {
-                            display: false
-                        }
-                    }
+                options: {
+                    responsive: true,
+                    scales: { y: { beginAtZero: true } }
                 }
-            }
-        });
+            });
+        }
 
-        // Category Pie Chart
-        const ctx2 = document.getElementById('categoryChart').getContext('2d');
-        new Chart(ctx2, {
-            type: 'pie',
-            data: {
-                labels: categoryData.map(c => c.categoryName),
-                datasets: [{
-                    data: categoryData.map(c => Math.abs(c.totalAmount)),
-                    backgroundColor: [
-                        '#FF6384',
-                        '#36A2EB',
-                        '#FFCE56',
-                        '#4BC0C0',
-                        '#9966FF',
-                        '#FF9F40',
-                        '#FF6384',
-                        '#C9CBCF'
-                    ],
-                    borderWidth: 2,
-                    borderColor: '#fff'
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: true,
-                plugins: {
-                    legend: {
-                        position: 'right',
-                        labels: {
-                            padding: 15,
-                            font: {
-                                size: 13,
-                                family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif'
-                            }
-                        }
-                    },
-                    tooltip: {
-                        callbacks: {
-                            label: function(context) {
-                                let label = context.label || '';
-                                if (label) {
-                                    label += ': ';
-                                }
-                                label += 'Rs. ' + context.parsed.toFixed(2);
-
-                                // Calculate percentage
-                                const total = context.dataset.data.reduce((a, b) => a + b, 0);
-                                const percentage = ((context.parsed / total) * 100).toFixed(1);
-                                label += ' (' + percentage + '%)';
-
-                                return label;
-                            }
-                        }
-                    }
-                }
-            }
-        });
+        // Pie chart
+        const ctx2 = document.getElementById('categoryChart');
+        if (ctx2) {
+            new Chart(ctx2, {
+                type: 'pie',
+                data: {
+                    labels: categoryLabels,
+                    datasets: [{
+                        data: categoryTotals,
+                        backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF']
+                    }]
+                },
+                options: { responsive: true }
+            });
+        }
     </script>
 </body>
 </html>
